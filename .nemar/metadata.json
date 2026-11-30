@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Free Recall of Word Lists with Repeated Items",
-  "description": "This dataset contains behavioral events and intracranial electrophysiological (iEEG) recordings from a repeated-item free recall task. Participants studied visually presented word lists, each containing 27 encoding events drawn from 12 unique words repeated one, two, or three times. After a 7-second delay they freely recalled the words in any order. Data were collected at clinical sites in collaboration with the Computational Memory Lab at the University of Pennsylvania.",
-  "methods_description": "Participants viewed word lists one word at a time, followed by a 7-second delay and a free recall phase. Word presentation duration varied across sessions (750 ms to 1600 ms). iEEG was recorded with Blackrock and Medtronic systems and provided in both monopolar and bipolar referencing, with per-subject electrode montages and MNI/Talairach coordinates when available.",
+  "description": "This dataset contains behavioral events and intracranial EEG recordings from a repeated-item free recall task. Participants studied visually presented word lists, with items presented once, twice, or three times, followed by a 7-second delay and free recall. Data were collected at multiple clinical sites in collaboration with the Computational Memory Lab at the University of Pennsylvania.",
+  "methods_description": "Each list contains 27 encoding events covering 12 unique words (3 presented once, 3 twice, 6 three times). Words were shown visually for 750 ms or 1600 ms depending on the session, followed by a 7-second delay and free recall. Intracranial recordings were acquired with Blackrock or Medtronic systems and are provided as monopolar and bipolar channels, with MNI and Talairach electrode coordinates where available.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -24,9 +24,6 @@
       "term": "item repetition"
     },
     {
-      "term": "word list learning"
-    },
-    {
       "term": "Memory",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
@@ -44,14 +41,14 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.18112/openneuro.ds005411.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
       "identifier": "https://nemar.org/dataset/on005411",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds005411.v1.0.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -71,5 +68,15 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5164ed118077f76b080d0c40de31bf4f4a6223246254cdd5f1b4e07438215d34"
+  "funding_references": [
+    {
+      "funder_name": "NIH",
+      "award_number": "R01-NS-106611"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "U01-NS-113198"
+    }
+  ],
+  "source_hash": "59a9a299191fc4e9b65a1629b77bb18acec05d518cefb54b8d45a4c22b89588c"
 }
