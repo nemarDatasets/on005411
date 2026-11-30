@@ -1,17 +1,24 @@
 {
-  "Name": "Free Recall of Word Lists with Repeated Items",
-  "BIDSVersion": "1.7.0",
-  "DatasetType": "raw",
+  "Acknowledgements": "We thank our collaborators who have helped in the collection of this data: Thomas Jefferson University Hospital, Dartmouth-Hitchcock Medical Center, Emory University Hospital, University of Texas Southwestern Medical Center.",
   "Authors": [
     "Haydn G. Herrema",
     "Michael J. Kahana"
   ],
+  "BIDSVersion": "1.7.0",
   "DatasetDOI": "10.82901/nemar.on005411",
+  "DatasetType": "raw",
+  "Funding": [
+    "NIH: R01-NS-106611",
+    "NIH: U01-NS-113198"
+  ],
   "License": "CC0",
+  "Name": "Free Recall of Word Lists with Repeated Items",
   "SourceDatasets": [
     {
-      "DOI": "doi:10.18112/openneuro.ds005411.v1.0.0"
+      "DOI": "doi:10.18112/openneuro.ds005411.v1.0.1",
+      "URL": "https://openneuro.org/datasets/ds005411/versions/1.0.1",
+      "Version": "1.0.1"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "2.0.0"
 }
